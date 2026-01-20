@@ -1,1 +1,1 @@
-In **JTJ** you should **_Trust_**. Management Production & [Content](url) Publishing 
+Ins **JTJ** you should **_Trust_**. Management Production & [Content](url) Publishing 
